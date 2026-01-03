@@ -1,0 +1,6 @@
+# Files to exclude from pub.dev package
+setup_and_test.ps1
+PROJECT_SUMMARY.md
+QUICKSTART.md
+example/DETECTION_RESULTS.md
+.dart_tool/

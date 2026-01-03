@@ -1,0 +1,24 @@
+name: styled_widget_lint_example
+description: Example project to test styled_widget_lint
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  styled_widget: ^0.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  custom_lint: ^0.8.1
+  styled_widget_lint:
+    path: ../
+
+# 配置 custom_lint
+analyzer:
+  plugins:
+    - custom_lint

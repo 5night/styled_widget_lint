@@ -1,0 +1,17 @@
+name: styled_widget_lint
+description: Custom lint rules to detect nested Flutter widgets and suggest styled_widget conversions (32/32 methods supported!)
+version: 1.0.0
+repository: https://github.com/5night/styled_widget_lint
+homepage: https://github.com/5night/styled_widget_lint
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  analyzer: '>=6.0.0 <9.0.0'
+  analyzer_plugin: ^0.13.0
+  custom_lint_builder: ^0.8.0
+
+dev_dependencies:
+  custom_lint: ^0.8.1
+  test: ^1.28.0
